@@ -1,0 +1,16 @@
+# 9_SumOfDigits.py
+# Description: Demonstrates a method which will display sum of all digits
+# Author: Kushal Karre
+# Date: 2026-12-15
+
+def compute_sumofdigits(inputNumber) :
+    total = 0
+    number = abs(inputNumber)
+    while number > 0 :
+        digit = number % 10
+        total = total + digit
+        number = int(number / 10)
+    return total
+
+inputnumber = int(input("Enter a number"))
+print(compute_sumofdigits(inputnumber))
