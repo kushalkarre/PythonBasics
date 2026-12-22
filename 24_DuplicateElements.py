@@ -29,18 +29,3 @@ print(f"Duplicate elements: {set_of_duplicates}")
 
 
 
-
-
-
-
-
-
-
-
-
-
-# numbers = [1, 2, 3, 2, 4, 3, 5, 2]
-# duplicates = [x for x in set(numbers) if numbers.count(x) > 1]
-
-# print(f"List: {numbers}")
-# print(f"Duplicate elements: {duplicates}")
