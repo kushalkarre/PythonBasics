@@ -18,13 +18,13 @@ A complete student record management system that provides:
 class Student :
 
     def __init__(self):
-        __name =''
-        __roll_no = ''
-        __marks = 0
+        self.__name =''
+        self.__roll_no = ''
+        self.__marks = 0
 
     def set_name(self, name) :
         if(name != '') :
-            self.__name__= name
+            self.__name = name
 
     def set_rollno(self, rollno) :
          if(rollno> 0) :   
@@ -35,7 +35,7 @@ class Student :
             self.__marks = marks                              
     
     def get_name(self) :
-        return self.__name__
+        return self.__name
 
     def get_rollNo(self):
         return self.__roll_no
@@ -47,7 +47,7 @@ class Student :
         print(f"Student Name : {self.get_name()} ,  {self.get_marks()} , {self.get_rollNo()}")
 
 
-student1 =Student()
+student1 = Student()
 
 student1.set_name('Kushal')
 student1.set_marks(24)
